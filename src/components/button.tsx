@@ -9,8 +9,16 @@ export default function Button({ children }: Props) {
 
   const styles = stylex.create({
     buttonColor: {
-      color: "red",
-      backgroundColor: "orange"
+      color: "black",
+      backgroundColor: {
+        default: "orange",
+        ":hover": "blue"
+      },
+      padding: 20,
+      fontSize: 18,
+      fontStyle: "italic",
+      fontWeight: "bold",
+      "cursor": "pointer"
     }
   })
 
